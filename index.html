@@ -1,0 +1,275 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+ 
+    <link rel="shortcut icon" href="Images/images.png" type="image/x-icon"> 
+    
+</head>
+
+<body>
+    <!--Navigation Bar-->
+    <nav id="home">
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1500">
+                <span>Cyrus LOCONON</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100"> <a
+                        href="#home">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"> <a
+                        href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300"> <a
+                        href="#skills">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400"> <a
+                        href="#services">Services</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500"> <a
+                        href="#contact">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home" onclick="cancel()">Home</a>
+                <a href="#about" onclick="cancel()">About</a>
+                <a href="#skills" onclick="cancel()">Skills</a>
+                <a href="#services" onclick="cancel()">Service</a>
+                <a href="#contact" onclick="cancel()">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <div class="main-container">
+            <div class="image" data-aos="zoom-out" data-aos-duration="3000">
+                <img src="Images/received_3106028949700043.gif" alt="">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1500" data-aos-delay="700">
+                    Hey, I'm
+                    <span>Cyrus</span>
+                </h1>
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="900">
+                    I'm a
+                    <span class="typewriter-text"></span>
+                    <label for=""></label>
+                </div>
+                <p data-aos="flip-down" data-aos-duration="1500" data-aos-delay="1100"> Passionate about Renewable
+                    Energy and Smart Energy Systems,
+                    I design and build innovative solutions including
+                    solar-powered systems, IoT monitoring platforms, automation with Arduino/ESP modules, and
+                    3D-designed prototypes.
+                    I love creating practical, efficient, and modern energy solutions that make a real impact.</p>
+                <div class="social-links">
+                    <a href="https://github.com/Cyruswil" target="_blank" data-aos="fade-up" data-aos-duration="1500"
+                        data-aos-delay="1300">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@cyruswilson.8585" target="_blank" data-aos="fade-up"
+                        data-aos-duration="1500" data-aos-delay="1400">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/cyrus-loconon-910201277/" target="_blank" data-aos="fade-up"
+                        data-aos-duration="1500" data-aos-delay="1500">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="#" target="_blank" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1600">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                </div>
+
+                <div class="btn" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1800">
+                    <a
+                        href="mailto:locononcyrus@gmail.com?subject=Hiring%20Cyrus%20Loconon&body=Hello%20Cyrus,%20I%20am%20interested%20in%20your%20services.">
+                        <button>Hire Me</button>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!--About Section Start-->
+    <section class="about" id="about">
+        <div class="content">
+            <div class="title" data-aos="fade-up" data-aos-duration="1500"> <span>About Me</span></div>
+            <div class="about-details">
+                <div class="left" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="200">
+                    <img src="Images/image7.jpg" alt="Renewable Energy Picture" style="object-fit: contain;" >
+                </div>
+                <div class="right">
+                    <div class="topic" data-aos="fade-left" data-aos-duration="1500" data-aos-delay="200">
+                        <h1 style="margin-left: 5%;">Innovating with Renewable Energy</h1>
+                    </div>
+                    <p data-aos="flip-down" data-aos-duration="1500" data-aos-delay="300">I am a Renewable Energy and
+                        Energy Systems graduate with hands-on
+                        experience in solar installations, IoT systems, remote monitoring, and electronic prototyping. I
+                        have worked on multiple projects
+                        involving Arduino, ESP32/ESP8266, RTC modules, sensors, and solar control systems. I am
+                        passionate about designing smart energy
+                        solutions, automation systems, and renewable-energy-powered devices. My goal is to create
+                        innovative technologies that make energy
+                        more accessible, efficient, and sustainable.</p>
+                    <div class="btn" data-aos="zoom-in-right" data-aos-duration="1500" data-aos-delay="400">
+                        <a href="CV.pdf" download="Cyrus_LOCONON.pdf">
+                            <button>Download CV</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--My Skill Section Start-->
+
+    <section class="skills" id="skills">
+        <div class="content">
+            <div class="title" data-aos="fade-up" data-aos-duration="1200"><span>My Skills</span></div>
+            <div class="skills-details">
+                <div class="text">
+                    <div class="topic" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="200">
+                        <h4 >Skills Reflects Our Knowledge</h4>
+                    </div>
+                    <p data-aos="fade-right">I have developed strong skills in renewable energy systems, IoT devices,
+                        electronics,
+                        and smart automation. My work includes solar installations, Arduino/ESP32 projects, energy
+                        monitoring, and prototype design. </p>
+                    <div class="experience" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="600">
+                        <div class="num">02</div>
+                        <div class="exp">
+                            Years Of <br />
+                            Experience
+                        </div>
+                    </div>
+                </div>
+                <div class="boxes">
+                    <div class="box">
+                        <div class="topic" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="150">Solar
+                            System Design
+                        </div>
+                        <div class="per" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="300">90%</div>
+                    </div>
+                    <div class="box">
+                        <div class="topic" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="150">
+                            Electronics & Sensors</div>
+                        <div class="per" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="300">80%</div>
+                    </div>
+                    <div class="box">
+                        <div class="topic" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="150">
+                            SolidWorks(3D)</div>
+                        <div class="per" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="300">70%</div>
+                    </div>
+                    <div class="box">
+                        <div class="topic" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="150">
+                            Programming (C/C++)</div>
+                        <div class="per" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="300">60%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Services Section Start-->
+    <section class="services" id="services">
+        <div class="content">
+            <div class="title" data-aos="fade-up" data-aos-duration="1200"> <span>My Services</span></div>
+            <div class="boxes">
+                <div class="box" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200">
+                    <div class="icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <div class="topic">Solar System Design</div>
+                    <p>Sizing of solar panels, batteries, charge controllers, and inverters for homes, farms, and small
+                        industries.</p>
+                </div>
+                <div class="box" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400">
+                    <div class="icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="topic">Energy Monitoring Systems</div>
+                    <p>Design of systems that track real-time consumption, solar production, battery levels, and
+                        performance metrics.</p>
+                </div>
+                <div class="box" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="600">
+                    <div class="icon">
+                      <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="topic">IoT & Automation Projects</div>
+                    <p>Development of connected devices using Arduino and ESP modules (smart home, smart irrigation,
+                        wireless control, sensors).</p>
+                </div>
+                <div class="box" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="800">
+                    <div class="icon">
+                    <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="topic">Electronic Prototyping</div>
+                    <p>Design and assembly of circuits, sensors, relays, and embedded solutions.</p>
+                </div>
+                <div class="box" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1000">
+                    <div class="icon">
+                       <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="topic">3D Design (SolidWorks)</div>
+                    <p>Modeling of mechanical structures, housings, robot chassis, and hardware prototypes.</p>
+                </div>
+                <div class="box" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1200">
+                    <div class="icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="topic">Educational Tutorials & Content Creation</div>
+                    <p>Creation of videos and documentation to teach electronics, renewable energy, and IoT concepts.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Contact Me Section Start-->
+    <section class="contact" id="contact">
+        <div class="content">
+            <div class="title" data-aos="fade-up" data-aos-duration="1500">
+                <span>Contact Me</span>
+            </div>
+            <div class="text">
+                <div class="topic" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="200">Have Any Project?
+                </div>
+                <p>Do you have a renewable energy or IoT project?
+                    I can help you design, prototype, or optimize your system.
+                    Feel free to reach out for collaboration, internships, or professional opportunities.</p>
+                <div class="btn" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="400">
+                    <a href="https://wa.me/22968564017" target="_blank">
+                        <button>Let's Chat</button>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Footer Section Start-->
+    <footer>
+        <div class="text">
+            <span>Created By
+                <a href="#">Cyrus</a>
+                |&#169;2026 All Right Reserved
+            </span>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
